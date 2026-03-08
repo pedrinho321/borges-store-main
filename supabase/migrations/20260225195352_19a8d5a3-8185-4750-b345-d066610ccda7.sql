@@ -1,0 +1,1 @@
+ALTER TABLE public.banners ADD COLUMN location text NOT NULL DEFAULT 'home_hero';

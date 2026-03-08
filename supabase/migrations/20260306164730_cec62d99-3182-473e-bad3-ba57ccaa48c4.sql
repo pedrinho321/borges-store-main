@@ -1,0 +1,1 @@
+ALTER TABLE public.store_settings ADD COLUMN favicon_url text DEFAULT NULL;
